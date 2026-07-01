@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0227/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0227/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛為勝光天子說王法經
+  identifiers:
+    krp: KR6i0227
+    cbeta: T15n0593
+    cbeta_old_id: T15n0593
+    authorityid: CA0001087
+    json_key: T0593
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0593.xml
+    old_id: T15n0593
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0227_000-T.yaml, hash: 'sha256:264259818b3eae53519fda11227e527938605cf74e15a30d06cbcc6fe943a586'}
+  - {seq: 1, filename: KR6i0227_001-T.yaml, hash: 'sha256:5a6b3ac1d31701b7c01b9ad4f749337fdb0e931133bbd5089f74d705995d23b7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0227_000-T.markers.yaml, hash: 'sha256:30512d82db0042665b830a74622ed5e312d570c3535ac6ec330ba2c16a373eec'}
+  - {seq: 1, role: markers, filename: assets/KR6i0227_001-T.markers.yaml, hash: 'sha256:36aaee05704a6a102dee133190449aaf3656c6c75f2d823a8b31de60f1096659'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0227_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2630
+  label: 佛為勝光天子說王法經
+  type: juan
+  level: 1
+hash: sha256:e9eaa2f1bf987e8dc10411ab6a0cd71bb93ff9da495460c5ce03fc9c24b16d82

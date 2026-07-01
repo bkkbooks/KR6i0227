@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0227/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛為勝光天子說王法經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0593.xml
+    old_id: T15n0593
+hash: sha256:264259818b3eae53519fda11227e527938605cf74e15a30d06cbcc6fe943a586
