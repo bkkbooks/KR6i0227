@@ -37,9 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0227_000.yaml, hash: 'sha256:264259818b3eae53519fda11227e527938605cf74e15a30d06cbcc6fe943a586'}
-  - {seq: 1, filename: KR6i0227_001.yaml, hash: 'sha256:b495822be8705b450fa80713e634074a8f99bb6415c7bc89fa5dae73e49620ca'}
+  - {seq: 1, filename: KR6i0227_001.yaml, hash: 'sha256:5a6b3ac1d31701b7c01b9ad4f749337fdb0e931133bbd5089f74d705995d23b7'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0227_001.markers.yaml, hash: 'sha256:d9728361b4c10accdff06e46963bd720fc94729e6e4c172200ba88f6566576a3'}
+  - {seq: 0, role: markers, filename: assets/KR6i0227_000.markers.yaml, hash: 'sha256:cb17036b5d86d67e06e94e724d1207d2c2b3729988f52021278a982d8a816abb'}
+  - {seq: 1, role: markers, filename: assets/KR6i0227_001.markers.yaml, hash: 'sha256:a7ddab0451d6e2e8cc27bce1a264d3c461222fedaa436db2d935d61d55c15ca7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -51,7 +52,4 @@ table_of_contents:
   label: 佛為勝光天子說王法經
   type: juan
   level: 1
-hash: sha256:df9c9f2a44b0d7a2979df376378e9d017d2931a9aec9818d8a53a4caabafb0a6
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1d92747e30674f838c1c8176a795652e8c9954c92f96fb0d0befcf48233b671a
