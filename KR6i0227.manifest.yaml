@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0227/v1
 canonical_location: https://kanripo.org/bkk/KR6i0227/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛為勝光天子說王法經
   identifiers:
@@ -37,10 +37,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0227_000.yaml, hash: 'sha256:264259818b3eae53519fda11227e527938605cf74e15a30d06cbcc6fe943a586'}
-  - {seq: 1, filename: KR6i0227_001.yaml, hash: 'sha256:5a6b3ac1d31701b7c01b9ad4f749337fdb0e931133bbd5089f74d705995d23b7'}
+  - {seq: 1, filename: KR6i0227_001.yaml, hash: 'sha256:d2503eba1e691be6b3f2655fb35d9ec0608077dd277c0425255ea24cb6ab40f6'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0227_000.markers.yaml, hash: 'sha256:cb17036b5d86d67e06e94e724d1207d2c2b3729988f52021278a982d8a816abb'}
-  - {seq: 1, role: markers, filename: assets/KR6i0227_001.markers.yaml, hash: 'sha256:a7ddab0451d6e2e8cc27bce1a264d3c461222fedaa436db2d935d61d55c15ca7'}
+  - {seq: 1, role: markers, filename: assets/KR6i0227_001.markers.yaml, hash: 'sha256:eaf262648ac9d693bb8f1e9959f323e014d31ffd877196e3a036040c76694bd5'}
 table_of_contents:
 - ref:
     seq: 1
@@ -52,4 +52,7 @@ table_of_contents:
   label: 佛為勝光天子說王法經
   type: juan
   level: 1
-hash: sha256:1d92747e30674f838c1c8176a795652e8c9954c92f96fb0d0befcf48233b671a
+hash: sha256:5c6bd8a3fbca54b72df1da94b801e06b4dec33f8acea4e0f09dfe518dd8881f2
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
